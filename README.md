@@ -14,7 +14,3 @@ macOS 27 下，Core Audio 能正常识别 TA-ZH1ES，但 Sony 播放器枚举设
 python3 patch.py
 open "Hi-Res Audio Player ZH1ES.app"
 ```
-
-耳放切到 **PC (USB-B)**，播放器首选项里选 **TA-ZH1ES** 和 **DSD Native**。
-
-脚本只修改副本，原版不变。副本仅保留 x86_64 架构，使用本机临时签名，未启用 Hardened Runtime。
