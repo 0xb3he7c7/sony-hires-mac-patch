@@ -1,0 +1,4 @@
+*.app/
+*.dylib
+.DS_Store
+__pycache__/
