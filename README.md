@@ -4,7 +4,7 @@ macOS 27 下，Core Audio 能正常识别 TA-ZH1ES，但 Sony 播放器枚举设
 
 补丁从 Core Audio 的设备 UID 识别 TA-ZH1ES，再用 UID 里的 location ID 匹配 AudioControl 接口。
 
-仅在 macOS 27.0.1 和播放器 1.2.7 上测试过。
+测试环境： macOS 27.0.1 、Sony Hi-Res Audio Player 1.2.7
 
 将 [Sony Hi-Res Audio Player 1.2.7](https://www.sony.com/electronics/support/software/00282554) 装到“应用程序”。需要 Python 3 和 Apple Command Line Tools，Apple 芯片的 Mac 还需要 Rosetta。
 
